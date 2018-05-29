@@ -1,6 +1,7 @@
 RDatasets-CSV-Import
 * Pending
-
+ACS Database Import command
+acs <- read.csv(url(""))
 Regressions for Data path
 Bayesian
 * Statistical analysis taken within the context of Bayesian inference.
