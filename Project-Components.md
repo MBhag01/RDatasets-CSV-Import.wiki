@@ -13,5 +13,7 @@ then further: ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/de8252
 * note that the gamma indicates the gamma function as defined below:
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/d40bd2656c5d261718de71dc3c623e3669bcc480)
 * Linear
+* Pending
 * Forest
-
+* ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/c5c5223ec3c01012f989e01ac149302fbc49161d)
+* ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/579a334c0c00016a31e72f5376399c37a30a12b7)
