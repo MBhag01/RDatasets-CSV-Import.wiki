@@ -3,7 +3,9 @@ RDatasets-CSV-Import
 
 Regressions for Data path
 * Bayesian
-1. <script src='https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.4/MathJax.js?config=TeX-MML-AM_CHTML' async></script>
+1.Statistical analysis taken within the context of Bayesian inference.
+2.Specifies conditional distribution considering a linear regression problem.
+3. y_{i} = \mathbf{x}_{i}^{\rm T} \boldsymbol\beta  + \epsilon_{i},
 * Linear
 * Forest
 
